@@ -1,0 +1,63 @@
+.gift-grid{
+
+    padding:80px 0;
+
+}
+
+.container{
+
+    width:90%;
+
+    margin:auto;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.hotspot{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    border:none;
+
+    cursor:pointer;
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    font-size:22px;
+
+}

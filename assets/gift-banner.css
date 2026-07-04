@@ -1,0 +1,81 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.gift-banner{
+    width:100%;
+    min-height:100vh;
+
+    background-image:url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1800");
+
+    background-size:cover;
+    background-position:center;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.gift-banner__overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.gift-banner__content{
+
+    position:relative;
+
+    text-align:center;
+
+    color:white;
+
+    max-width:700px;
+}
+
+.gift-banner__content h1{
+
+    font-size:72px;
+
+    margin-bottom:25px;
+
+}
+
+.gift-banner__content p{
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    margin-bottom:35px;
+
+}
+
+.shop-btn{
+
+    padding:18px 45px;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:white;
+
+    color:black;
+
+    font-size:18px;
+
+    transition:.4s;
+}
+
+.shop-btn:hover{
+
+    background:black;
+
+    color:white;
+
+}
